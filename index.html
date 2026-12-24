@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How Much Do AI Training Jobs Pay? Pay Data by Job Type</title>
+<meta name="description" content="AI training jobs list a median of $65 an hour. See pay by type of work and platform from 3,105 open listings, with free CSV files.">
+<link rel="canonical" href="https://armghanshabir.github.io/ai-training-pay-data/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="How Much Do AI Training Jobs Pay? Pay Data by Job Type">
+<meta property="og:description" content="AI training jobs list a median of $65 an hour. See pay by type of work and platform from 3,105 open listings, with free CSV files.">
+<meta property="og:url" content="https://armghanshabir.github.io/ai-training-pay-data/">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230f6b4f'/%3E%3Cpath d='M8 12h16M8 20h10' stroke='%23fff' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Dataset","name":"AI Training Pay Data","description":"Hourly pay stated in 3,105 open AI training, data annotation and AI evaluation job listings, summarised by type of work and by platform.","url":"https://armghanshabir.github.io/ai-training-pay-data/","dateModified":"2026-12-24","temporalCoverage":"2026-12-24","isAccessibleForFree":true,"license":"https://creativecommons.org/licenses/by/4.0/","creator":{"@type":"Organization","name":"AITrainerGigs","url":"https://aitrainergigs.com"},"variableMeasured":"Hourly pay in US dollars","distribution":[{"@type":"DataDownload","encodingFormat":"text/csv","contentUrl":"https://armghanshabir.github.io/ai-training-pay-data/data/pay-by-work-type.csv"},{"@type":"DataDownload","encodingFormat":"text/csv","contentUrl":"https://armghanshabir.github.io/ai-training-pay-data/data/pay-by-platform.csv"}]}</script>
+<style>
+:root{--paper:#f6f5f1;--card:#fff;--ink:#15171b;--soft:#555b61;--line:#dedcd4;--mark:#007a55;--bar:#a9d3c3;--link:#0f6b4f}
+@media(prefers-color-scheme:dark){:root{--paper:#101312;--card:#171b1a;--ink:#eceef0;--soft:#a5adaa;--line:#2c3331;--mark:#4cc79c;--bar:#245a48;--link:#63d0aa}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main,footer{max-width:760px;margin:0 auto;padding:0 20px}
+main{padding-top:56px}
+h1{font-size:clamp(2rem,6vw,2.9rem);line-height:1.1;letter-spacing:-.025em;margin:0 0 14px;text-wrap:balance}
+h2{font-size:1.45rem;line-height:1.25;letter-spacing:-.01em;margin:56px 0 10px;text-wrap:balance}
+p{margin:0 0 16px;max-width:66ch}
+a{color:var(--link);text-underline-offset:3px}
+a:focus-visible,summary:focus-visible,.row:focus-visible{outline:2px solid var(--mark);outline-offset:3px;border-radius:3px}
+.date{color:var(--soft);font-size:.95rem}
+.hero{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 18px;border-top:2px solid var(--ink);border-bottom:1px solid var(--line);padding:22px 0;margin:28px 0}
+.hero strong{font-size:clamp(3.2rem,12vw,5rem);line-height:1;letter-spacing:-.04em}
+.hero span{max-width:36ch;color:var(--soft)}
+.bands{list-style:none;padding:0;margin:20px 0}
+.bands li{display:grid;grid-template-columns:120px 1fr 48px;gap:12px;align-items:center;padding:6px 0}
+.bands div{height:12px}
+.bands div i{display:block;height:100%;background:var(--mark);border-radius:0 4px 4px 0}
+.bands b,.val{text-align:right;font-variant-numeric:tabular-nums;font-weight:600}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:18px 18px 12px;margin:20px 0 12px}
+.key{display:flex;flex-wrap:wrap;gap:6px 22px;color:var(--soft);font-size:.88rem;margin-bottom:12px}
+.key span{display:inline-flex;align-items:center;gap:8px}
+.key .d{width:12px;height:12px;border-radius:50%;background:var(--mark)}
+.key .b{width:26px;height:8px;border-radius:4px;background:var(--bar)}
+.axis,.row{display:grid;grid-template-columns:158px 1fr 48px;gap:14px;align-items:center}
+.axis{height:22px;color:var(--soft);font-size:.8rem}
+.axis div{position:relative;height:100%}
+.axis i{position:absolute;transform:translateX(-50%);font-style:normal}
+.row{min-height:34px;font-size:.95rem;border-radius:3px}
+.row .name{line-height:1.2}
+.plot{position:relative;align-self:stretch}
+.plot u{position:absolute;top:0;bottom:0;width:1px;background:var(--line)}
+.plot b{position:absolute;top:50%;height:8px;margin-top:-4px;background:var(--bar);border-radius:4px}
+.plot em{position:absolute;top:50%;width:12px;height:12px;margin:-6px 0 0 -6px;border-radius:50%;background:var(--mark);box-shadow:0 0 0 2px var(--card)}
+#tip{position:fixed;left:0;top:0;z-index:2;max-width:260px;background:var(--ink);color:var(--paper);font-size:.85rem;line-height:1.4;padding:8px 11px;border-radius:6px;pointer-events:none}
+details{margin:0 0 20px}
+summary{cursor:pointer;color:var(--link);font-weight:600}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;margin-top:12px;font-size:.95rem;font-variant-numeric:tabular-nums}
+th,td{text-align:right;padding:8px 10px;border-bottom:1px solid var(--line);white-space:nowrap}
+th:first-child{text-align:left;padding-left:0}
+thead th{color:var(--soft);font-size:.85rem}
+tbody th{font-weight:500}
+ul.plain{padding-left:20px;max-width:66ch}
+ul.plain li{margin-bottom:8px}
+footer{margin-top:64px;padding-top:20px;padding-bottom:48px;color:var(--soft);font-size:.92rem}
+footer p{border-top:1px solid var(--line);padding-top:20px}
+@media(max-width:560px){body{font-size:16px}main{padding-top:36px}.axis,.row{grid-template-columns:104px 1fr 40px;gap:10px}.row{font-size:.86rem;min-height:40px}.panel{padding:14px 12px 8px}.bands li{grid-template-columns:104px 1fr 42px}th,td{padding:8px 7px}}
+</style>
+</head>
+<body>
+<main>
+<h1>How much do AI training jobs pay?</h1>
+<p class="date">Pay listed in open jobs on 24 December 2026</p>
+<div class="hero"><strong>$65</strong><span>an hour is the median pay across 3,105 open listings. Half of them pay between $36 and $110.</span></div>
+<p>Pay depends heavily on the type of work. Legal ($120), medical and health ($100) and engineering ($90) pay the most. Data annotation ($20), audio and voice ($30) and language ($37) pay the least.</p>
+<p>These figures come from <a href="https://aitrainergigs.com">AITrainerGigs</a>, a job board that collects AI training jobs from 77 platforms and checks them daily. They show what listings offer, not what workers end up earning.</p>
+
+<h2>How many jobs pay each rate</h2>
+<ul class="bands">
+<li><span>Under $25</span><div><i style="width:10%"></i></div><b>10%</b></li>
+<li><span>$25 to $49</span><div><i style="width:29%"></i></div><b>29%</b></li>
+<li><span>$50 to $99</span><div><i style="width:30%"></i></div><b>30%</b></li>
+<li><span>$100 or more</span><div><i style="width:31%"></i></div><b>31%</b></li>
+</ul>
+
+<h2>Pay by type of work</h2>
+<p>Legal and medical work, which usually needs professional training, sits at the top. The bars show how widely pay varies within each type, so two jobs of the same kind can be far apart.</p>
+<div class="panel">
+<div class="key"><span><i class="d"></i>Median hourly pay</span><span><i class="b"></i>Middle half of listings</span></div>
+<div class="chart" role="img" aria-label="Hourly pay by type of work. The table below has every number.">
+<div class="axis" aria-hidden="true"><span></span><div><i style="left:0.00%">$0</i><i style="left:33.33%">$50</i><i style="left:66.67%">$100</i><i style="left:100.00%">$150</i></div><span></span></div>
+<div class="row" tabindex="0" data-tip="Legal: half of listings pay $83 to $130, median $120 (149 listings)"><span class="name">Legal</span><div class="plot"><u style="left:0.00%"></u><u style="left:33.33%"></u><u style="left:66.67%"></u><u style="left:100.00%"></u><b style="left:55.33%;width:31.33%"></b><em style="left:80.00%"></em></div><span class="val">$120</span></div>
+<div class="row" tabindex="0" data-tip="Medical and health: half of listings pay $63 to $130, median $100 (323 listings)"><span class="name">Medical and health</span><div class="plot"><u style="left:0.00%"></u><u style="left:33.33%"></u><u style="left:66.67%"></u><u style="left:100.00%"></u><b style="left:42.00%;width:44.67%"></b><em style="left:66.67%"></em></div><span class="val">$100</span></div>
+<div class="row" tabindex="0" data-tip="Engineering: half of listings pay $57 to $125, median $90 (223 listings)"><span class="name">Engineering</span><div class="plot"><u style="left:0.00%"></u><u style="left:33.33%"></u><u style="left:66.67%"></u><u style="left:100.00%"></u><b style="left:38.00%;width:45.33%"></b><em style="left:60.00%"></em></div><span class="val">$90</span></div>
+<div class="row" tabindex="0" data-tip="Finance: half of listings pay $65 to $125, median $90 (182 listings)"><span class="name">Finance</span><div class="plot"><u style="left:0.00%"></u><u style="left:33.33%"></u><u style="left:66.67%"></u><u style="left:100.00%"></u><b style="left:43.33%;width:40.00%"></b><em style="left:60.00%"></em></div><span class="val">$90</span></div>
+<div class="row" tabindex="0" data-tip="Data science: half of listings pay $65 to $100, median $83 (45 listings)"><span class="name">Data science</span><div class="plot"><u style="left:0.00%"></u><u style="left:33.33%"></u><u style="left:66.67%"></u><u style="left:100.00%"></u><b style="left:43.33%;width:23.33%"></b><em style="left:55.33%"></em></div><span class="val">$83</span></div>
+<div class="row" tabindex="0" data-tip="Science (STEM): half of listings pay $45 to $125, median $83 (289 listings)"><span class="name">Science (STEM)</span><div class="plot"><u style="left:0.00%"></u><u style="left:33.33%"></u><u style="left:66.67%"></u><u style="left:100.00%"></u><b style="left:30.00%;width:53.33%"></b><em style="left:55.33%"></em></div><span class="val">$83</span></div>
+<div class="row" tabindex="0" data-tip="Coding: half of listings pay $63 to $90, median $75 (318 listings)"><span class="name">Coding</span><div class="plot"><u style="left:0.00%"></u><u style="left:33.33%"></u><u style="left:66.67%"></u><u style="left:100.00%"></u><b style="left:42.00%;width:18.00%"></b><em style="left:50.00%"></em></div><span class="val">$75</span></div>
+<div class="row" tabindex="0" data-tip="Mathematics: half of listings pay $32 to $100, median $73 (32 listings)"><span class="name">Mathematics</span><div class="plot"><u style="left:0.00%"></u><u style="left:33.33%"></u><u style="left:66.67%"></u><u style="left:100.00%"></u><b style="left:21.33%;width:45.33%"></b><em style="left:48.67%"></em></div><span class="val">$73</span></div>
+<div class="row" tabindex="0" data-tip="Business: half of listings pay $36 to $105, median $67 (182 listings)"><span class="name">Business</span><div class="plot"><u style="left:0.00%"></u><u style="left:33.33%"></u><u style="left:66.67%"></u><u style="left:100.00%"></u><b style="left:24.00%;width:46.00%"></b><em style="left:44.67%"></em></div><span class="val">$67</span></div>
+<div class="row" tabindex="0" data-tip="Creative: half of listings pay $35 to $77, median $45 (76 listings)"><span class="name">Creative</span><div class="plot"><u style="left:0.00%"></u><u style="left:33.33%"></u><u style="left:66.67%"></u><u style="left:100.00%"></u><b style="left:23.33%;width:28.00%"></b><em style="left:30.00%"></em></div><span class="val">$45</span></div>
+<div class="row" tabindex="0" data-tip="AI evaluation: half of listings pay $15 to $115, median $41 (200 listings)"><span class="name">AI evaluation</span><div class="plot"><u style="left:0.00%"></u><u style="left:33.33%"></u><u style="left:66.67%"></u><u style="left:100.00%"></u><b style="left:10.00%;width:66.67%"></b><em style="left:27.33%"></em></div><span class="val">$41</span></div>
+<div class="row" tabindex="0" data-tip="Language: most listings pay about $37 (497 listings)"><span class="name">Language</span><div class="plot"><u style="left:0.00%"></u><u style="left:33.33%"></u><u style="left:66.67%"></u><u style="left:100.00%"></u><b style="left:24.00%;width:0.67%"></b><em style="left:24.67%"></em></div><span class="val">$37</span></div>
+<div class="row" tabindex="0" data-tip="Audio and voice: half of listings pay $23 to $36, median $30 (193 listings)"><span class="name">Audio and voice</span><div class="plot"><u style="left:0.00%"></u><u style="left:33.33%"></u><u style="left:66.67%"></u><u style="left:100.00%"></u><b style="left:15.33%;width:8.67%"></b><em style="left:20.00%"></em></div><span class="val">$30</span></div>
+<div class="row" tabindex="0" data-tip="Data annotation: half of listings pay $12 to $30, median $20 (70 listings)"><span class="name">Data annotation</span><div class="plot"><u style="left:0.00%"></u><u style="left:33.33%"></u><u style="left:66.67%"></u><u style="left:100.00%"></u><b style="left:8.00%;width:12.00%"></b><em style="left:13.33%"></em></div><span class="val">$20</span></div>
+</div>
+</div>
+<details><summary>See the numbers as a table</summary>
+<div class="scroll"><table>
+<thead><tr><th scope="col">Type of work</th><th scope="col">Median</th><th scope="col">Middle half</th><th scope="col">Listings</th><th scope="col">Platforms</th></tr></thead>
+<tbody>
+<tr><th scope="row">Legal</th><td>$120</td><td>$83–$130</td><td>149</td><td>19</td></tr>
+<tr><th scope="row">Medical and health</th><td>$100</td><td>$63–$130</td><td>323</td><td>24</td></tr>
+<tr><th scope="row">Engineering</th><td>$90</td><td>$57–$125</td><td>223</td><td>17</td></tr>
+<tr><th scope="row">Finance</th><td>$90</td><td>$65–$125</td><td>182</td><td>23</td></tr>
+<tr><th scope="row">Data science</th><td>$83</td><td>$65–$100</td><td>45</td><td>13</td></tr>
+<tr><th scope="row">Science (STEM)</th><td>$83</td><td>$45–$125</td><td>289</td><td>18</td></tr>
+<tr><th scope="row">Coding</th><td>$75</td><td>$63–$90</td><td>318</td><td>26</td></tr>
+<tr><th scope="row">Mathematics</th><td>$73</td><td>$32–$100</td><td>32</td><td>13</td></tr>
+<tr><th scope="row">Business</th><td>$67</td><td>$36–$105</td><td>182</td><td>12</td></tr>
+<tr><th scope="row">Creative</th><td>$45</td><td>$35–$77</td><td>76</td><td>14</td></tr>
+<tr><th scope="row">AI evaluation</th><td>$41</td><td>$15–$115</td><td>200</td><td>23</td></tr>
+<tr><th scope="row">Language</th><td>$37</td><td>$36–$37</td><td>497</td><td>18</td></tr>
+<tr><th scope="row">Audio and voice</th><td>$30</td><td>$23–$36</td><td>193</td><td>17</td></tr>
+<tr><th scope="row">Data annotation</th><td>$20</td><td>$12–$30</td><td>70</td><td>16</td></tr>
+</tbody></table></div>
+</details>
+
+<h2>Pay by platform</h2>
+<p>A high median doesn't always mean a platform pays better for the same job. Some mostly list expert roles, while others list a lot of language work. You can compare what each one offers on this list of <a href="https://aitrainergigs.com/platforms">AI training platforms</a>.</p>
+<div class="panel">
+<div class="key"><span><i class="d"></i>Median hourly pay</span><span><i class="b"></i>Middle half of listings</span></div>
+<div class="chart" role="img" aria-label="Hourly pay by platform. The table below has every number.">
+<div class="axis" aria-hidden="true"><span></span><div><i style="left:0.00%">$0</i><i style="left:44.44%">$100</i><i style="left:88.89%">$200</i></div><span></span></div>
+<div class="row" tabindex="0" data-tip="Alpheva AI: half of listings pay $128 to $205, median $183 (130 listings)"><span class="name">Alpheva AI</span><div class="plot"><u style="left:0.00%"></u><u style="left:44.44%"></u><u style="left:88.89%"></u><b style="left:56.89%;width:34.22%"></b><em style="left:81.33%"></em></div><span class="val">$183</span></div>
+<div class="row" tabindex="0" data-tip="HUMXN: half of listings pay $73 to $194, median $163 (27 listings)"><span class="name">HUMXN</span><div class="plot"><u style="left:0.00%"></u><u style="left:44.44%"></u><u style="left:88.89%"></u><b style="left:32.44%;width:53.78%"></b><em style="left:72.44%"></em></div><span class="val">$163</span></div>
+<div class="row" tabindex="0" data-tip="Prolific: most listings pay about $130 (179 listings)"><span class="name">Prolific</span><div class="plot"><u style="left:0.00%"></u><u style="left:44.44%"></u><u style="left:88.89%"></u><b style="left:57.78%;width:0.44%"></b><em style="left:57.78%"></em></div><span class="val">$130</span></div>
+<div class="row" tabindex="0" data-tip="DataAnnotation: half of listings pay $40 to $125, median $125 (157 listings)"><span class="name">DataAnnotation</span><div class="plot"><u style="left:0.00%"></u><u style="left:44.44%"></u><u style="left:88.89%"></u><b style="left:17.78%;width:37.78%"></b><em style="left:55.56%"></em></div><span class="val">$125</span></div>
+<div class="row" tabindex="0" data-tip="Workbolt: half of listings pay $100 to $108, median $100 (27 listings)"><span class="name">Workbolt</span><div class="plot"><u style="left:0.00%"></u><u style="left:44.44%"></u><u style="left:88.89%"></u><b style="left:44.44%;width:3.56%"></b><em style="left:44.44%"></em></div><span class="val">$100</span></div>
+<div class="row" tabindex="0" data-tip="Micro1: half of listings pay $50 to $125, median $90 (335 listings)"><span class="name">Micro1</span><div class="plot"><u style="left:0.00%"></u><u style="left:44.44%"></u><u style="left:88.89%"></u><b style="left:22.22%;width:33.33%"></b><em style="left:40.00%"></em></div><span class="val">$90</span></div>
+<div class="row" tabindex="0" data-tip="RemoExperts: half of listings pay $68 to $100, median $90 (31 listings)"><span class="name">RemoExperts</span><div class="plot"><u style="left:0.00%"></u><u style="left:44.44%"></u><u style="left:88.89%"></u><b style="left:30.22%;width:14.22%"></b><em style="left:40.00%"></em></div><span class="val">$90</span></div>
+<div class="row" tabindex="0" data-tip="Mercor: half of listings pay $50 to $105, median $85 (332 listings)"><span class="name">Mercor</span><div class="plot"><u style="left:0.00%"></u><u style="left:44.44%"></u><u style="left:88.89%"></u><b style="left:22.22%;width:24.44%"></b><em style="left:37.78%"></em></div><span class="val">$85</span></div>
+<div class="row" tabindex="0" data-tip="Sovrano AI: most listings pay about $83 (20 listings)"><span class="name">Sovrano AI</span><div class="plot"><u style="left:0.00%"></u><u style="left:44.44%"></u><u style="left:88.89%"></u><b style="left:36.89%;width:0.44%"></b><em style="left:36.89%"></em></div><span class="val">$83</span></div>
+<div class="row" tabindex="0" data-tip="Patronus AI: half of listings pay $80 to $100, median $80 (72 listings)"><span class="name">Patronus AI</span><div class="plot"><u style="left:0.00%"></u><u style="left:44.44%"></u><u style="left:88.89%"></u><b style="left:35.56%;width:8.89%"></b><em style="left:35.56%"></em></div><span class="val">$80</span></div>
+<div class="row" tabindex="0" data-tip="AfterQuery: half of listings pay $50 to $111, median $77 (296 listings)"><span class="name">AfterQuery</span><div class="plot"><u style="left:0.00%"></u><u style="left:44.44%"></u><u style="left:88.89%"></u><b style="left:22.22%;width:27.11%"></b><em style="left:34.22%"></em></div><span class="val">$77</span></div>
+<div class="row" tabindex="0" data-tip="YPAI: half of listings pay $40 to $103, median $72 (282 listings)"><span class="name">YPAI</span><div class="plot"><u style="left:0.00%"></u><u style="left:44.44%"></u><u style="left:88.89%"></u><b style="left:17.78%;width:28.00%"></b><em style="left:32.00%"></em></div><span class="val">$72</span></div>
+<div class="row" tabindex="0" data-tip="Alignerr: half of listings pay $30 to $83, median $65 (167 listings)"><span class="name">Alignerr</span><div class="plot"><u style="left:0.00%"></u><u style="left:44.44%"></u><u style="left:88.89%"></u><b style="left:13.33%;width:23.56%"></b><em style="left:28.89%"></em></div><span class="val">$65</span></div>
+<div class="row" tabindex="0" data-tip="Braintrust: half of listings pay $23 to $93, median $54 (38 listings)"><span class="name">Braintrust</span><div class="plot"><u style="left:0.00%"></u><u style="left:44.44%"></u><u style="left:88.89%"></u><b style="left:10.22%;width:31.11%"></b><em style="left:24.00%"></em></div><span class="val">$54</span></div>
+<div class="row" tabindex="0" data-tip="Anyone AI: half of listings pay $40 to $65, median $50 (46 listings)"><span class="name">Anyone AI</span><div class="plot"><u style="left:0.00%"></u><u style="left:44.44%"></u><u style="left:88.89%"></u><b style="left:17.78%;width:11.11%"></b><em style="left:22.22%"></em></div><span class="val">$50</span></div>
+<div class="row" tabindex="0" data-tip="Claru: half of listings pay $29 to $78, median $45 (20 listings)"><span class="name">Claru</span><div class="plot"><u style="left:0.00%"></u><u style="left:44.44%"></u><u style="left:88.89%"></u><b style="left:12.89%;width:21.78%"></b><em style="left:20.00%"></em></div><span class="val">$45</span></div>
+<div class="row" tabindex="0" data-tip="Grayder: half of listings pay $26 to $76, median $44 (32 listings)"><span class="name">Grayder</span><div class="plot"><u style="left:0.00%"></u><u style="left:44.44%"></u><u style="left:88.89%"></u><b style="left:11.56%;width:22.22%"></b><em style="left:19.56%"></em></div><span class="val">$44</span></div>
+<div class="row" tabindex="0" data-tip="Meridial: most listings pay about $37 (571 listings)"><span class="name">Meridial</span><div class="plot"><u style="left:0.00%"></u><u style="left:44.44%"></u><u style="left:88.89%"></u><b style="left:16.00%;width:0.44%"></b><em style="left:16.44%"></em></div><span class="val">$37</span></div>
+<div class="row" tabindex="0" data-tip="Rise Data Labs: half of listings pay $30 to $35, median $30 (95 listings)"><span class="name">Rise Data Labs</span><div class="plot"><u style="left:0.00%"></u><u style="left:44.44%"></u><u style="left:88.89%"></u><b style="left:13.33%;width:2.22%"></b><em style="left:13.33%"></em></div><span class="val">$30</span></div>
+<div class="row" tabindex="0" data-tip="Innodata: half of listings pay $15 to $18, median $16 (34 listings)"><span class="name">Innodata</span><div class="plot"><u style="left:0.00%"></u><u style="left:44.44%"></u><u style="left:88.89%"></u><b style="left:6.67%;width:1.33%"></b><em style="left:7.11%"></em></div><span class="val">$16</span></div>
+<div class="row" tabindex="0" data-tip="Truelancer: half of listings pay $13 to $81, median $16 (32 listings)"><span class="name">Truelancer</span><div class="plot"><u style="left:0.00%"></u><u style="left:44.44%"></u><u style="left:88.89%"></u><b style="left:5.78%;width:30.22%"></b><em style="left:7.11%"></em></div><span class="val">$16</span></div>
+<div class="row" tabindex="0" data-tip="Volga Partners: half of listings pay $8 to $23, median $13 (62 listings)"><span class="name">Volga Partners</span><div class="plot"><u style="left:0.00%"></u><u style="left:44.44%"></u><u style="left:88.89%"></u><b style="left:3.56%;width:6.67%"></b><em style="left:5.78%"></em></div><span class="val">$13</span></div>
+<div class="row" tabindex="0" data-tip="Visora: most listings pay about $12 (21 listings)"><span class="name">Visora</span><div class="plot"><u style="left:0.00%"></u><u style="left:44.44%"></u><u style="left:88.89%"></u><b style="left:5.33%;width:0.44%"></b><em style="left:5.33%"></em></div><span class="val">$12</span></div>
+</div>
+</div>
+<details><summary>See the numbers as a table</summary>
+<div class="scroll"><table>
+<thead><tr><th scope="col">Platform</th><th scope="col">Median</th><th scope="col">Middle half</th><th scope="col">Listings</th></tr></thead>
+<tbody>
+<tr><th scope="row">Alpheva AI</th><td>$183</td><td>$128–$205</td><td>130</td></tr>
+<tr><th scope="row">HUMXN</th><td>$163</td><td>$73–$194</td><td>27</td></tr>
+<tr><th scope="row">Prolific</th><td>$130</td><td>$130–$130</td><td>179</td></tr>
+<tr><th scope="row">DataAnnotation</th><td>$125</td><td>$40–$125</td><td>157</td></tr>
+<tr><th scope="row">Workbolt</th><td>$100</td><td>$100–$108</td><td>27</td></tr>
+<tr><th scope="row">Micro1</th><td>$90</td><td>$50–$125</td><td>335</td></tr>
+<tr><th scope="row">RemoExperts</th><td>$90</td><td>$68–$100</td><td>31</td></tr>
+<tr><th scope="row">Mercor</th><td>$85</td><td>$50–$105</td><td>332</td></tr>
+<tr><th scope="row">Sovrano AI</th><td>$83</td><td>$83–$83</td><td>20</td></tr>
+<tr><th scope="row">Patronus AI</th><td>$80</td><td>$80–$100</td><td>72</td></tr>
+<tr><th scope="row">AfterQuery</th><td>$77</td><td>$50–$111</td><td>296</td></tr>
+<tr><th scope="row">YPAI</th><td>$72</td><td>$40–$103</td><td>282</td></tr>
+<tr><th scope="row">Alignerr</th><td>$65</td><td>$30–$83</td><td>167</td></tr>
+<tr><th scope="row">Braintrust</th><td>$54</td><td>$23–$93</td><td>38</td></tr>
+<tr><th scope="row">Anyone AI</th><td>$50</td><td>$40–$65</td><td>46</td></tr>
+<tr><th scope="row">Claru</th><td>$45</td><td>$29–$78</td><td>20</td></tr>
+<tr><th scope="row">Grayder</th><td>$44</td><td>$26–$76</td><td>32</td></tr>
+<tr><th scope="row">Meridial</th><td>$37</td><td>$36–$37</td><td>571</td></tr>
+<tr><th scope="row">Rise Data Labs</th><td>$30</td><td>$30–$35</td><td>95</td></tr>
+<tr><th scope="row">Innodata</th><td>$16</td><td>$15–$18</td><td>34</td></tr>
+<tr><th scope="row">Truelancer</th><td>$16</td><td>$13–$81</td><td>32</td></tr>
+<tr><th scope="row">Volga Partners</th><td>$13</td><td>$8–$23</td><td>62</td></tr>
+<tr><th scope="row">Visora</th><td>$12</td><td>$12–$12</td><td>21</td></tr>
+</tbody></table></div>
+</details>
+
+<h2>What to know before you compare</h2>
+<ul class="plain">
+<li><strong>Work isn't guaranteed.</strong> Most of these are contract jobs, so weekly hours can rise, fall or stop.</li>
+<li><strong>Location can change the rate.</strong> Some jobs pay different rates by country, or only accept people from certain places.</li>
+<li><strong>Taxes are usually yours to pay.</strong> Contractors often have to set money aside themselves.</li>
+</ul>
+<p>If you're new to this, read <a href="https://aitrainergigs.com/start">how to start with AI training work</a> before you apply.</p>
+
+<h2>How the numbers are worked out</h2>
+<ul class="plain">
+<li>There were 6,523 open jobs on 24 December 2026. This page uses the 3,105 that give a clear hourly rate in US dollars. They come from 46 of the 77 platforms.</li>
+<li>One platform supplies more than half the listings for some types, so those numbers mostly reflect its rates: language (Meridial).</li>
+<li>If a job gives a range, its midpoint is used. Identical listings from one platform count once.</li>
+<li>“Middle half” leaves out the lowest-paying quarter and the highest-paying quarter.</li>
+<li>Left out: jobs with no pay listed, pay per task, “up to” rates, and pay per hour of recorded audio, because that isn't the same as an hour of work.</li>
+<li>Types of work and platforms with fewer than 20 usable listings aren't shown. 326 jobs that didn't fit a type shown here count only toward the overall and platform numbers.</li>
+<li>Some platforms describe their hourly rates as estimates.</li>
+</ul>
+
+<h2>Download and reuse the data</h2>
+<p><a href="data/pay-by-work-type.csv" download>Pay by type of work (CSV)</a><br><a href="data/pay-by-platform.csv" download>Pay by platform (CSV)</a></p>
+<p>The data is free to use, including for business, under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Please credit AITrainerGigs with a link to aitrainergigs.com. The files are also <a href="https://github.com/Armghanshabir/ai-training-pay-data">on GitHub</a>.</p>
+</main>
+<footer><p>Made by the owner of AITrainerGigs. That site earns a referral fee from some of the platforms listed here. It has no effect on these numbers.</p></footer>
+<div id="tip" role="status" hidden></div>
+<script>
+const tip=document.getElementById("tip");
+const show=(row,x,y)=>{tip.textContent=row.dataset.tip;tip.hidden=false;const w=tip.offsetWidth,h=tip.offsetHeight;tip.style.left=Math.max(8,Math.min(x+14,innerWidth-w-8))+"px";tip.style.top=(y+18+h>innerHeight?y-h-12:y+18)+"px"};
+document.querySelectorAll(".row").forEach(row=>{
+row.addEventListener("pointermove",e=>show(row,e.clientX,e.clientY));
+row.addEventListener("pointerleave",()=>tip.hidden=true);
+row.addEventListener("focus",()=>{if(!row.matches(":focus-visible"))return;const r=row.getBoundingClientRect();show(row,r.left+120,r.top)});
+row.addEventListener("blur",()=>tip.hidden=true)});
+addEventListener("scroll",()=>tip.hidden=true,{passive:true});
+</script>
+</body>
+</html>
