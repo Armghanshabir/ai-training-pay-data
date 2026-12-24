@@ -1,0 +1,15 @@
+work_type,listings,platforms,pay_25th_percentile_usd_hour,pay_median_usd_hour,pay_75th_percentile_usd_hour,snapshot_date
+"Legal",149,19,83,120,130,2026-12-24
+"Medical and health",323,24,63,100,130,2026-12-24
+"Engineering",223,17,57,90,125,2026-12-24
+"Finance",182,23,65,90,125,2026-12-24
+"Data science",45,13,65,83,100,2026-12-24
+"Science (STEM)",289,18,45,83,125,2026-12-24
+"Coding",318,26,63,75,90,2026-12-24
+"Mathematics",32,13,32,73,100,2026-12-24
+"Business",182,12,36,67,105,2026-12-24
+"Creative",76,14,35,45,77,2026-12-24
+"AI evaluation",200,23,15,41,115,2026-12-24
+"Language",497,18,36,37,37,2026-12-24
+"Audio and voice",193,17,23,30,36,2026-12-24
+"Data annotation",70,16,12,20,30,2026-12-24
